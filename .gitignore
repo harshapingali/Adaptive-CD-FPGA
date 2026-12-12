@@ -1,0 +1,43 @@
+﻿# Original reference materials
+01_References/
+
+# Private project materials
+00_Project_Management/
+07_Research/
+08_Documentation/
+09_Presentation/
+06_Results/
+
+# MATLAB
+*.asv
+*.mat
+*.mex*
+slprj/
+codegen/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# FPGA generated files
+.Xil/
+*.jou
+*.log
+*.bit
+*.dcp
+*.wdb
+*.runs/
+*.cache/
+*.sim/
+*.gen/
+
+# Private credentials
+.env
+*.pem
+*.key
+
+# Operating system
+Thumbs.db
+.DS_Store
